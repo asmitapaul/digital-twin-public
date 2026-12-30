@@ -13,6 +13,15 @@ The AI Twin can respond to user queries conversationally, identify questions it 
 
 ## Screenshots:
 
-### Chat Landing Page
+### Chat Landing Page:
 
-![Chat Landing Page]()
+![Chat Landing Page](Digital_Twin_Project/Digital_Twin_Landing_Page_Screenshot.png)
+
+![Chat Screenshot 1](Digital_Twin_Project/Digital_Twin_Chat_Screenshot1.png)
+
+![Chat Screenshot 2](Digital_Twin_Project/Digital_Twin_Chat_Screenshot2.png)
+
+![Pushover Screenshot 1](Digital_Twin_Project/Digital_Twin_Pushover_Screenshot1.png)
+
+![Pushover Screenshot 2](Digital_Twin_Project/Digital_Twin_Pushover_Screenshot2.png)
+
