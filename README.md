@@ -11,3 +11,8 @@ Web Interface and Deployment: Built the conversational interface using Gradio an
 
 The AI Twin can respond to user queries conversationally, identify questions it cannot adequately answer and record them for future review, collect email addresses from interested users interested to get in touch and send real-time mobile notifications whenever either of these events occur.
 
+## Screenshots:
+
+### Chat Landing Page
+
+![Chat Landing Page]()
